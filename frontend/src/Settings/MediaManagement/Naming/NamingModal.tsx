@@ -131,11 +131,13 @@ const fileNameAnimeTokens = [
 
 const seriesTokens = [
   { token: '{Series Title}', example: "The Series Title's!", footNotes: '1' },
+  { token: '{Series Title:DE}', example: 'Serienname', footNotes: '1' },
   {
     token: '{Series CleanTitle}',
     example: "The Series Title's!",
     footNotes: '1',
   },
+  { token: '{Series CleanTitle:DE}', example: 'Serienname', footNotes: '1' },
   {
     token: '{Series TitleYear}',
     example: "The Series Title's! (2010)",
@@ -187,6 +189,7 @@ const seriesTokens = [
     footNotes: '1',
   },
   { token: '{Series TitleFirstCharacter}', example: 'S', footNotes: '1' },
+  { token: '{Series TitleFirstCharacter:DE}', example: 'S', footNotes: '1' },
   { token: '{Series Year}', example: '2010' },
 ];
 
@@ -220,7 +223,9 @@ const absoluteTokens = [
 
 const episodeTitleTokens = [
   { token: '{Episode Title}', example: "Episode's Title", footNotes: '1' },
+  { token: '{Episode Title:DE}', example: 'Folgentitel', footNotes: '1' },
   { token: '{Episode CleanTitle}', example: 'Episodes Title', footNotes: '1' },
+  { token: '{Episode CleanTitle:DE}', example: 'Folgentitel', footNotes: '1' },
 ];
 
 const qualityTokens = [
